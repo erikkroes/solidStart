@@ -5,6 +5,10 @@
   "keywords": [],
   "author": "Erik Kroes",
   "license": "CC-BY-NC-SA-4.0",
+  "scripts": {
+  "start": "npx @11ty/eleventy --serve",
+  "build": "npx @11ty/eleventy"
+  },
   "devDependencies": {
     "@11ty/eleventy": "^0.12.1"
   }
